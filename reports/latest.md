@@ -1,6 +1,6 @@
 # PRC Workforce — Website Check
 
-*Generated 23 Nov 2026 18:47 UTC · target: https://www.prcworkforce.com/*
+*Generated 30 Nov 2026 19:46 UTC · target: https://www.prcworkforce.com/*
 
 ## Summary
 
@@ -14,7 +14,7 @@
 | Flagship inconsistencies | 2 |
 | Stats to verify | 23 |
 | Missing meta descriptions | 0 |
-| UK HR news items | 2 |
+| UK HR news items | 4 |
 
 **Status: ACTION REQUIRED**
 
@@ -28,10 +28,10 @@ Claims that should read the *same* everywhere on the site. A difference here is 
 
 ### Core programme length (values seen next to programme/protocol wording)
 
-- **91-day** on:
-    - https://www.prcworkforce.com/privacy.html
 - **90-day** on:
     - https://www.prcworkforce.com/how-it-works.html
+    - https://www.prcworkforce.com/privacy.html
+- **91-day** on:
     - https://www.prcworkforce.com/privacy.html
 
 ### Per-employee price
@@ -48,8 +48,10 @@ Claims about people or businesses stated with a percentage or big number and **n
 
 - "Usually the cheaper fix 02 · Didn't know it existed 20% 36 of the 178 who replied You pay for it, and word never reached them."
   — https://www.prcworkforce.com
-- "Nearly 85% of UK employers said only 3 to 5% of their staff used their employee assistance programme."
-  — https://www.prcworkforce.com/councils.html
+- "Employees who knew their EAP existed 27% While 79% of employers offer one, HCML, 2024."
+  — https://www.prcworkforce.com/due-diligence.html
+- "(Annual spend per employee ÷ usage %) × 100 = cost per person who used it Illustration only: £15 per employee a year and 12% usage gives (£15 ÷ 12) × 100 = £125 per person who used it."
+  — https://www.prcworkforce.com/due-diligence.html
 - "Hays, 2025 68% of employers say they do not measure the effectiveness of their initiatives."
   — https://www.prcworkforce.com/who-it-reaches.html
 - "Hays also found 57% ask staff for feedback on their approach."
@@ -58,10 +60,8 @@ Claims about people or businesses stated with a percentage or big number and **n
   — https://www.prcworkforce.com/who-it-reaches.html
 - "GRiD, 2026 18% of staff whose company offers benefits are fully aware of everything on offer."
   — https://www.prcworkforce.com/who-it-reaches.html
-- "Employees who knew their EAP existed 27% While 79% of employers offer one, HCML, 2024."
-  — https://www.prcworkforce.com/due-diligence.html
-- "(Annual spend per employee ÷ usage %) × 100 = cost per person who used it Illustration only: £15 per employee a year and 12% usage gives (£15 ÷ 12) × 100 = £125 per person who used it."
-  — https://www.prcworkforce.com/due-diligence.html
+- "Nearly 85% of UK employers said only 3 to 5% of their staff used their employee assistance programme."
+  — https://www.prcworkforce.com/councils.html
 - "Read the one-page summary → Section 1 The usage figure 9% of the people who replied used any employer-provided support in the last twelve months."
   — https://www.prcworkforce.com/specimen-report.html
 - "9% 16 people 2 Did not know any support existed Word never reached them."
@@ -105,6 +105,10 @@ Claims about people or businesses stated with a percentage or big number and **n
 
 Recent UK items (previous 14 days), UK-scoped so it stays on your market. Open the link to read the source.
 
+- **[30 Nov 2026]** Care leavers to be fast-tracked into work through guaranteed jobs scheme  
+  GOV.UK — DWP news — https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme
+- **[24 Nov 2026]** UK economy and savers to benefit from new flexibilities over £160 billion pension surpluses  
+  GOV.UK — DWP news — https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses
 - **[17 Nov 2026]** Work and Pensions Secretary statement on the Milburn review into young people and work  
   GOV.UK — DWP news — https://www.gov.uk/government/speeches/work-and-pensions-secretary-statement-on-the-milburn-review-into-young-people-and-work
 - **[17 Nov 2026]** The independent Young People and Work Review: what it means for young people  
@@ -114,13 +118,13 @@ Recent UK items (previous 14 days), UK-scoped so it stays on your market. Open t
 
 | Page | Status | Words |
 | --- | --- | --- |
-| https://www.prcworkforce.com | 200 | 1810 |
+| https://www.prcworkforce.com | 200 | 1919 |
 | https://www.prcworkforce.com/councils.html | 200 | 2073 |
 | https://www.prcworkforce.com/disclosures.html | 200 | 1210 |
 | https://www.prcworkforce.com/due-diligence.html | 200 | 2611 |
 | https://www.prcworkforce.com/free-audit-agreement.html | 200 | 1198 |
 | https://www.prcworkforce.com/how-it-works.html | 200 | 705 |
-| https://www.prcworkforce.com/index.html | 200 | 1810 |
+| https://www.prcworkforce.com/index.html | 200 | 1919 |
 | https://www.prcworkforce.com/privacy.html | 200 | 1139 |
 | https://www.prcworkforce.com/questions.html | 200 | 676 |
 | https://www.prcworkforce.com/sample-report.html | 200 | 591 |
