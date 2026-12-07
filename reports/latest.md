@@ -1,6 +1,6 @@
 # PRC Workforce — Website Check
 
-*Generated 30 Nov 2026 19:46 UTC · target: https://www.prcworkforce.com/*
+*Generated 07 Dec 2026 20:17 UTC · target: https://www.prcworkforce.com/*
 
 ## Summary
 
@@ -14,7 +14,7 @@
 | Flagship inconsistencies | 2 |
 | Stats to verify | 23 |
 | Missing meta descriptions | 0 |
-| UK HR news items | 4 |
+| UK HR news items | 3 |
 
 **Status: ACTION REQUIRED**
 
@@ -48,10 +48,6 @@ Claims about people or businesses stated with a percentage or big number and **n
 
 - "Usually the cheaper fix 02 · Didn't know it existed 20% 36 of the 178 who replied You pay for it, and word never reached them."
   — https://www.prcworkforce.com
-- "Employees who knew their EAP existed 27% While 79% of employers offer one, HCML, 2024."
-  — https://www.prcworkforce.com/due-diligence.html
-- "(Annual spend per employee ÷ usage %) × 100 = cost per person who used it Illustration only: £15 per employee a year and 12% usage gives (£15 ÷ 12) × 100 = £125 per person who used it."
-  — https://www.prcworkforce.com/due-diligence.html
 - "Hays, 2025 68% of employers say they do not measure the effectiveness of their initiatives."
   — https://www.prcworkforce.com/who-it-reaches.html
 - "Hays also found 57% ask staff for feedback on their approach."
@@ -60,6 +56,10 @@ Claims about people or businesses stated with a percentage or big number and **n
   — https://www.prcworkforce.com/who-it-reaches.html
 - "GRiD, 2026 18% of staff whose company offers benefits are fully aware of everything on offer."
   — https://www.prcworkforce.com/who-it-reaches.html
+- "Employees who knew their EAP existed 27% While 79% of employers offer one, HCML, 2024."
+  — https://www.prcworkforce.com/due-diligence.html
+- "(Annual spend per employee ÷ usage %) × 100 = cost per person who used it Illustration only: £15 per employee a year and 12% usage gives (£15 ÷ 12) × 100 = £125 per person who used it."
+  — https://www.prcworkforce.com/due-diligence.html
 - "Nearly 85% of UK employers said only 3 to 5% of their staff used their employee assistance programme."
   — https://www.prcworkforce.com/councils.html
 - "Read the one-page summary → Section 1 The usage figure 9% of the people who replied used any employer-provided support in the last twelve months."
@@ -105,14 +105,12 @@ Claims about people or businesses stated with a percentage or big number and **n
 
 Recent UK items (previous 14 days), UK-scoped so it stays on your market. Open the link to read the source.
 
+- **[01 Dec 2026]** Free training to help small businesses support employee health and tackle workplace sickness  
+  GOV.UK — DWP news — https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness
 - **[30 Nov 2026]** Care leavers to be fast-tracked into work through guaranteed jobs scheme  
   GOV.UK — DWP news — https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme
 - **[24 Nov 2026]** UK economy and savers to benefit from new flexibilities over £160 billion pension surpluses  
   GOV.UK — DWP news — https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses
-- **[17 Nov 2026]** Work and Pensions Secretary statement on the Milburn review into young people and work  
-  GOV.UK — DWP news — https://www.gov.uk/government/speeches/work-and-pensions-secretary-statement-on-the-milburn-review-into-young-people-and-work
-- **[17 Nov 2026]** The independent Young People and Work Review: what it means for young people  
-  GOV.UK — DWP news — https://www.gov.uk/government/news/the-independent-young-people-and-work-review-what-it-means-for-young-people
 
 ## Appendix — pages crawled
 
