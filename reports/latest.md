@@ -1,6 +1,6 @@
 # PRC Workforce — Website Check
 
-*Generated 15 Dec 2026 02:53 UTC · target: https://www.prcworkforce.com/*
+*Generated 21 Dec 2026 16:20 UTC · target: https://www.prcworkforce.com/*
 
 ## Summary
 
@@ -10,7 +10,7 @@
 | Pages OK | 15 |
 | Pages failed | 0 |
 | Broken links (genuine) | 0 |
-| Links to verify manually (bot-blocked) | 0 |
+| Links to verify manually (bot-blocked) | 2 |
 | Flagship inconsistencies | 2 |
 | Stats to verify | 23 |
 | Missing meta descriptions | 0 |
@@ -21,6 +21,13 @@
 ## 1. Broken links
 
 No genuinely broken links found (nothing returned 404/410/5xx or was unreachable).
+
+**Links to verify manually** — these returned 403/429, which usually means the site blocks automated checkers, *not* that the link is dead. Open each in a browser to confirm.
+
+| Link | Status | Found on |
+| --- | --- | --- |
+| https://ico.org.uk/ESDWebPages/Entry/ZC287879 | 403 | https://www.prcworkforce.com<br>https://www.prcworkforce.com/index.html<br>https://www.prcworkforce.com/privacy.html<br>(+1 more) |
+| https://ico.org.uk | 403 | https://www.prcworkforce.com/privacy.html |
 
 ## 2. Flagship consistency
 
@@ -48,8 +55,10 @@ Claims about people or businesses stated with a percentage or big number and **n
 
 - "Usually the cheaper fix 02 · Didn't know it existed 20% 36 of the 178 who replied You pay for it, and word never reached them."
   — https://www.prcworkforce.com
-- "Nearly 85% of UK employers said only 3 to 5% of their staff used their employee assistance programme."
-  — https://www.prcworkforce.com/councils.html
+- "Employees who knew their EAP existed 27% While 79% of employers offer one, HCML, 2024."
+  — https://www.prcworkforce.com/due-diligence.html
+- "(Annual spend per employee ÷ usage %) × 100 = cost per person who used it Illustration only: £15 per employee a year and 12% usage gives (£15 ÷ 12) × 100 = £125 per person who used it."
+  — https://www.prcworkforce.com/due-diligence.html
 - "Hays, 2025 68% of employers say they do not measure the effectiveness of their initiatives."
   — https://www.prcworkforce.com/who-it-reaches.html
 - "Hays also found 57% ask staff for feedback on their approach."
@@ -58,10 +67,6 @@ Claims about people or businesses stated with a percentage or big number and **n
   — https://www.prcworkforce.com/who-it-reaches.html
 - "GRiD, 2026 18% of staff whose company offers benefits are fully aware of everything on offer."
   — https://www.prcworkforce.com/who-it-reaches.html
-- "Employees who knew their EAP existed 27% While 79% of employers offer one, HCML, 2024."
-  — https://www.prcworkforce.com/due-diligence.html
-- "(Annual spend per employee ÷ usage %) × 100 = cost per person who used it Illustration only: £15 per employee a year and 12% usage gives (£15 ÷ 12) × 100 = £125 per person who used it."
-  — https://www.prcworkforce.com/due-diligence.html
 - "Read the one-page summary → Section 1 The usage figure 9% of the people who replied used any employer-provided support in the last twelve months."
   — https://www.prcworkforce.com/specimen-report.html
 - "9% 16 people 2 Did not know any support existed Word never reached them."
@@ -86,12 +91,14 @@ Claims about people or businesses stated with a percentage or big number and **n
   — https://www.prcworkforce.com/specimen-report.html
 - "29% of shift and field staff did not know any support existed, against 14% of desk staff."
   — https://www.prcworkforce.com/specimen-report.html
+- "Nearly 85% of UK employers said only 3 to 5% of their staff used their employee assistance programme."
+  — https://www.prcworkforce.com/councils.html
+- "9% of the people who replied used any of the support on offer in the last twelve months."
+  — https://www.prcworkforce.com/specimen-summary.html
 - "How many used any of the support 9% of the people who replied used any of the support on offer in the last twelve months."
   — https://www.prcworkforce.com/sample-report.html
 - "Where the gap sits 29% of shift and field staff did not know any support existed, against 14% of desk staff."
   — https://www.prcworkforce.com/sample-report.html
-- "9% of the people who replied used any of the support on offer in the last twelve months."
-  — https://www.prcworkforce.com/specimen-summary.html
 
 ## 4. Page-quality issues
 
@@ -105,12 +112,12 @@ Claims about people or businesses stated with a percentage or big number and **n
 
 Recent UK items (previous 14 days), UK-scoped so it stays on your market. Open the link to read the source.
 
+- **[15 Dec 2026]** Response fulfilling commitment to bring together the available evidence on work coach and third-party employment support  
+  GOV.UK — DWP news — https://www.gov.uk/government/publications/response-fulfilling-commitment-to-bring-together-the-available-evidence-on-work-coach-and-third-party-employment-support
 - **[11 Dec 2026]** National rollout of Youth Hubs to help young people into work reaches halfway point with new opening in Salford  
   GOV.UK — DWP news — https://www.gov.uk/government/news/national-rollout-of-youth-hubs-to-help-young-people-into-work-reaches-halfway-point-with-new-opening-in-salford
 - **[08 Dec 2026]** Defence Jobs Plan to tackle youth unemployment  
   GOV.UK — DWP news — https://www.gov.uk/government/news/defence-jobs-plan-to-tackle-youth-unemployment
-- **[01 Dec 2026]** Free training to help small businesses support employee health and tackle workplace sickness  
-  GOV.UK — DWP news — https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness
 
 ## Appendix — pages crawled
 
